@@ -1,0 +1,188 @@
+ Image outreachflow-app Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 653B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 1.22kB 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/node:22-slim
+#3 DONE 1.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 170B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [1/9] FROM docker.io/library/node:22-slim@sha256:4b150b48b4116e2a22f2c39cc27025fbf4f153e2078fd3b14d159fdb5c7279da
+#6 resolve docker.io/library/node:22-slim@sha256:4b150b48b4116e2a22f2c39cc27025fbf4f153e2078fd3b14d159fdb5c7279da 0.1s done
+#6 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 10.05kB 0.0s done
+#5 DONE 0.1s
+
+#7 [3/9] WORKDIR /app
+#7 CACHED
+
+#8 [4/9] COPY package.json package-lock.json ./
+#8 CACHED
+
+#9 [5/9] COPY prisma ./prisma
+#9 CACHED
+
+#10 [2/9] RUN apt-get update -y  && apt-get install -y --no-install-recommends openssl  && rm -rf /var/lib/apt/lists/*
+#10 CACHED
+
+#11 [6/9] RUN npm install --no-audit --no-fund
+#11 CACHED
+
+#12 [7/9] COPY . .
+#12 DONE 0.2s
+
+#13 [8/9] RUN npx prisma generate  && npm run build
+#13 2.780 Prisma schema loaded from prisma/schema.prisma
+#13 3.827 
+#13 3.827 ✔ Generated Prisma Client (v6.19.3) to ./node_modules/@prisma/client in 742ms
+#13 3.827 
+#13 3.827 Start by importing your Prisma Client (See: https://pris.ly/d/importing-client)
+#13 3.827 
+#13 3.827 Tip: Want to turn off tips and other hints? https://pris.ly/tip-4-nohints
+#13 3.827 
+#13 4.068 
+#13 4.068 > outreachflow@0.1.0 build
+#13 4.068 > next build
+#13 4.068 
+#13 5.385 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+#13 5.385 This information is used to shape Next.js' roadmap and prioritize features.
+#13 5.385 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#13 5.386 https://nextjs.org/telemetry
+#13 5.386 
+#13 5.519    ▲ Next.js 15.5.28
+#13 5.519    - Experiments (use with caution):
+#13 5.519      · serverActions
+#13 5.519 
+#13 5.626    Creating an optimized production build ...
+#13 34.75  ✓ Compiled successfully in 25.1s
+#13 34.76    Linting and checking validity of types ...
+#13 47.51    Collecting page data ...
+#13 51.02 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 51.03 [outreachflow] scheduler started (tick every ~60s)
+#13 52.90    Generating static pages (0/35) ...
+#13 53.76    Generating static pages (8/35) 
+#13 53.88    Generating static pages (17/35) 
+#13 53.88    Generating static pages (26/35) 
+#13 54.14  ✓ Generating static pages (35/35)
+#13 56.52    Finalizing page optimization ...
+#13 56.52    Collecting build traces ...
+#13 69.70 
+#13 69.71 Route (app)                                 Size  First Load JS
+#13 69.71 ┌ ○ /                                      177 B         106 kB
+#13 69.71 ├ ○ /_not-found                             1 kB         103 kB
+#13 69.71 ├ ƒ /accounts                               6 kB         119 kB
+#13 69.71 ├ ƒ /analytics                           4.65 kB         218 kB
+#13 69.71 ├ ƒ /api/accounts                          234 B         103 kB
+#13 69.71 ├ ƒ /api/accounts/[id]                     234 B         103 kB
+#13 69.71 ├ ƒ /api/accounts/[id]/test                234 B         103 kB
+#13 69.71 ├ ƒ /api/analytics                         234 B         103 kB
+#13 69.71 ├ ƒ /api/auth/gmail                        234 B         103 kB
+#13 69.71 ├ ƒ /api/auth/gmail/callback               234 B         103 kB
+#13 69.71 ├ ƒ /api/auth/login                        234 B         103 kB
+#13 69.71 ├ ƒ /api/auth/logout                       234 B         103 kB
+#13 69.71 ├ ƒ /api/auth/register                     234 B         103 kB
+#13 69.71 ├ ƒ /api/campaigns                         234 B         103 kB
+#13 69.71 ├ ƒ /api/campaigns/[id]                    234 B         103 kB
+#13 69.71 ├ ƒ /api/campaigns/[id]/activate           234 B         103 kB
+#13 69.71 ├ ƒ /api/campaigns/[id]/pause              234 B         103 kB
+#13 69.71 ├ ƒ /api/campaigns/generate                234 B         103 kB
+#13 69.71 ├ ƒ /api/deliverability/dns                234 B         103 kB
+#13 69.71 ├ ƒ /api/deliverability/placement          234 B         103 kB
+#13 69.71 ├ ƒ /api/deliverability/validate           234 B         103 kB
+#13 69.71 ├ ƒ /api/keys                              234 B         103 kB
+#13 69.71 ├ ƒ /api/lead-lists                        234 B         103 kB
+#13 69.71 ├ ƒ /api/leads                             234 B         103 kB
+#13 69.71 ├ ƒ /api/leads/[id]                        234 B         103 kB
+#13 69.71 ├ ƒ /api/leads/import                      234 B         103 kB
+#13 69.71 ├ ƒ /api/limits                            234 B         103 kB
+#13 69.71 ├ ƒ /api/me                                234 B         103 kB
+#13 69.71 ├ ƒ /api/public/v1/campaigns               234 B         103 kB
+#13 69.71 ├ ƒ /api/public/v1/leads                   234 B         103 kB
+#13 69.71 ├ ƒ /api/public/v1/ping                    234 B         103 kB
+#13 69.71 ├ ƒ /api/public/v1/replies                 234 B         103 kB
+#13 69.71 ├ ƒ /api/track/click/[trackingId]          234 B         103 kB
+#13 69.71 ├ ƒ /api/track/open/[trackingId]           234 B         103 kB
+#13 69.71 ├ ƒ /api/unibox                            234 B         103 kB
+#13 69.71 ├ ƒ /api/unibox/[id]                       234 B         103 kB
+#13 69.71 ├ ƒ /api/unibox/[id]/actions               234 B         103 kB
+#13 69.71 ├ ƒ /api/unibox/[id]/ai-draft              234 B         103 kB
+#13 69.71 ├ ƒ /api/unsubscribe/[token]               234 B         103 kB
+#13 69.71 ├ ƒ /api/warmup                            234 B         103 kB
+#13 69.71 ├ ƒ /api/webhooks                          234 B         103 kB
+#13 69.71 ├ ƒ /api/workspace                         234 B         103 kB
+#13 69.71 ├ ƒ /api/workspace/brand                   234 B         103 kB
+#13 69.71 ├ ƒ /api/workspace/members                 234 B         103 kB
+#13 69.71 ├ ƒ /api/workspace/whitelabel              234 B         103 kB
+#13 69.71 ├ ƒ /campaigns                           6.26 kB         122 kB
+#13 69.71 ├ ƒ /campaigns/[id]                        177 B         106 kB
+#13 69.71 ├ ƒ /dashboard                             177 B         106 kB
+#13 69.71 ├ ƒ /deliverability                      5.18 kB         114 kB
+#13 69.71 ├ ƒ /integrations                        6.73 kB         116 kB
+#13 69.71 ├ ƒ /leads                               6.39 kB         116 kB
+#13 69.71 ├ ○ /login                               2.29 kB         115 kB
+#13 69.71 ├ ƒ /settings                            5.95 kB         115 kB
+#13 69.71 ├ ○ /signup                              2.37 kB         115 kB
+#13 69.71 ├ ƒ /unibox                              6.41 kB         116 kB
+#13 69.71 ├ ƒ /unsubscribe/[token]                 2.41 kB         112 kB
+#13 69.71 └ ƒ /warmup                              4.93 kB         219 kB
+#13 69.71 + First Load JS shared by all             102 kB
+#13 69.71   ├ chunks/1255-60d8dc7c8c9309a1.js      46.3 kB
+#13 69.71   ├ chunks/4bd1b696-100b9d70ed4e49c1.js  54.2 kB
+#13 69.71   └ other shared chunks (total)          1.98 kB
+#13 69.71 
+#13 69.71 
+#13 69.71 ƒ Middleware                             39.8 kB
+#13 69.71 
+#13 69.71 ○  (Static)   prerendered as static content
+#13 69.71 ƒ  (Dynamic)  server-rendered on demand
+#13 69.71 
+#13 DONE 71.1s
+
+#14 [9/9] RUN printf '#!/bin/sh\nset -e\nmkdir -p /app/data\necho "[outreachflow] applying database schema..."\nnpx prisma db push --skip-generate\necho "[outreachflow] starting server on :3000"\nexec npm run start -- -p 3000\n' > /usr/local/bin/entry.sh  && chmod +x /usr/local/bin/entry.sh
+#14 DONE 0.7s
+
+#15 exporting to image
+#15 exporting layers
+#15 exporting layers 6.8s done
+#15 exporting manifest sha256:71efaf2df2d02fc56046e7fd3b99b01cccdd055fad8cdb9aeb6f636a7983a923 0.1s done
+#15 exporting config sha256:62ce5c704fded74cc57df85ea4eb4d500c789cefd6342fbedaab6bbec4abdf57 0.1s done
+#15 exporting attestation manifest sha256:62c200a67831ff608a59c5a20c5d1586fc477f23638621d1a0b64ebf276a62e9 0.1s done
+#15 exporting manifest list sha256:34d336ba67264101d1f2eedfd902d85dd5d90470dcfbf65cbeb5615b4bb1bc52
+#15 exporting manifest list sha256:34d336ba67264101d1f2eedfd902d85dd5d90470dcfbf65cbeb5615b4bb1bc52 0.1s done
+#15 naming to docker.io/library/outreachflow-app:latest done
+#15 unpacking to docker.io/library/outreachflow-app:latest
+#15 unpacking to docker.io/library/outreachflow-app:latest 1.6s done
+#15 DONE 8.8s
+
+#16 resolving provenance for metadata file
+#16 DONE 0.1s
+ Image outreachflow-app Built 
+ Network outreachflow_default Creating 
+ Network outreachflow_default Creating 
+ Network outreachflow_default Created 
+ Network outreachflow_default Created 
+ Container outreachflow Creating 
+ Container outreachflow Created 
+ Container outreachflow Starting 
+ Container outreachflow Started 

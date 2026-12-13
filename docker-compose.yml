@@ -1,0 +1,21 @@
+services:
+  app:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_APP_URL: "http://localhost:7777"
+    container_name: outreachflow
+    restart: unless-stopped
+    ports:
+      - "7777:3000"
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: "file:/app/data/dev.db"
+      APP_URL: "http://localhost:7777"
+      NEXT_PUBLIC_APP_URL: "http://localhost:7777"
+      APP_SECRET: ${APP_SECRET:-of_change_me_default_secret}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GMAIL_CLIENT_ID: ${GMAIL_CLIENT_ID:-}
+      GMAIL_CLIENT_SECRET: ${GMAIL_CLIENT_SECRET:-}
+    volumes:
+      - ./data:/app/data

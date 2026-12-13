@@ -1,0 +1,23 @@
+
+> outreachflow@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3000
+   - Network:      http://10.5.0.2:3000
+   - Environments: .env
+   - Experiments (use with caution):
+     · serverActions
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ○ Compiling /middleware ...
+ ✓ Compiled /middleware in 926ms (196 modules)
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 30.5s (1026 modules)
+ GET /dashboard 200 in 31222ms
+[outreachflow] scheduler started (tick every ~60s)
+ ○ Compiling /api/workspace/brand ...
+ ✓ Compiled /api/workspace/brand in 1505ms (1016 modules)
+ GET /api/workspace/brand 200 in 1669ms
+ GET /dashboard 200 in 354ms

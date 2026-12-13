@@ -1,0 +1,102 @@
+
+> outreachflow@0.1.0 build
+> next build
+
+   ▲ Next.js 15.5.28
+   - Environments: .env
+   - Experiments (use with caution):
+     · serverActions
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 7.9s
+   Linting and checking validity of types ...
+   Collecting page data ...
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+[outreachflow] scheduler started (tick every ~60s)
+   Generating static pages (0/36) ...
+   Generating static pages (9/36) 
+   Generating static pages (18/36) 
+   Generating static pages (27/36) 
+ ✓ Generating static pages (36/36)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ○ /                                      177 B         106 kB
+├ ○ /_not-found                             1 kB         104 kB
+├ ƒ /accounts                               6 kB         119 kB
+├ ƒ /analytics                           4.81 kB         219 kB
+├ ƒ /api/accounts                          234 B         103 kB
+├ ƒ /api/accounts/[id]                     234 B         103 kB
+├ ƒ /api/accounts/[id]/test                234 B         103 kB
+├ ƒ /api/analytics                         234 B         103 kB
+├ ƒ /api/auth/gmail                        234 B         103 kB
+├ ƒ /api/auth/gmail/callback               234 B         103 kB
+├ ƒ /api/auth/login                        234 B         103 kB
+├ ƒ /api/auth/logout                       234 B         103 kB
+├ ƒ /api/auth/register                     234 B         103 kB
+├ ƒ /api/campaigns                         234 B         103 kB
+├ ƒ /api/campaigns/[id]                    234 B         103 kB
+├ ƒ /api/campaigns/[id]/activate           234 B         103 kB
+├ ƒ /api/campaigns/[id]/pause              234 B         103 kB
+├ ƒ /api/campaigns/generate                234 B         103 kB
+├ ƒ /api/deliverability/dns                234 B         103 kB
+├ ƒ /api/deliverability/placement          234 B         103 kB
+├ ƒ /api/deliverability/validate           234 B         103 kB
+├ ƒ /api/keys                              234 B         103 kB
+├ ƒ /api/lead-lists                        234 B         103 kB
+├ ƒ /api/leads                             234 B         103 kB
+├ ƒ /api/leads/[id]                        234 B         103 kB
+├ ƒ /api/leads/import                      234 B         103 kB
+├ ƒ /api/limits                            234 B         103 kB
+├ ƒ /api/me                                234 B         103 kB
+├ ƒ /api/public/v1/campaigns               234 B         103 kB
+├ ƒ /api/public/v1/leads                   234 B         103 kB
+├ ƒ /api/public/v1/ping                    234 B         103 kB
+├ ƒ /api/public/v1/replies                 234 B         103 kB
+├ ƒ /api/track/click/[trackingId]          234 B         103 kB
+├ ƒ /api/track/open/[trackingId]           234 B         103 kB
+├ ƒ /api/unibox                            234 B         103 kB
+├ ƒ /api/unibox/[id]                       234 B         103 kB
+├ ƒ /api/unibox/[id]/actions               234 B         103 kB
+├ ƒ /api/unibox/[id]/ai-draft              234 B         103 kB
+├ ƒ /api/unsubscribe/[token]               234 B         103 kB
+├ ƒ /api/warmup                            234 B         103 kB
+├ ƒ /api/webhooks                          234 B         103 kB
+├ ƒ /api/workspace                         234 B         103 kB
+├ ƒ /api/workspace/brand                   234 B         103 kB
+├ ƒ /api/workspace/members                 234 B         103 kB
+├ ƒ /api/workspace/whitelabel              234 B         103 kB
+├ ƒ /campaigns                           6.26 kB         123 kB
+├ ƒ /campaigns/[id]                        177 B         106 kB
+├ ƒ /dashboard                             177 B         106 kB
+├ ƒ /deliverability                      5.33 kB         115 kB
+├ ○ /icon.svg                                0 B            0 B
+├ ƒ /integrations                         6.9 kB         116 kB
+├ ƒ /leads                               6.54 kB         116 kB
+├ ○ /login                               2.33 kB         115 kB
+├ ƒ /settings                            6.09 kB         115 kB
+├ ○ /signup                               2.4 kB         115 kB
+├ ƒ /unibox                              6.54 kB         116 kB
+├ ƒ /unsubscribe/[token]                 2.43 kB         112 kB
+└ ƒ /warmup                              5.09 kB         219 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-60d8dc7c8c9309a1.js      46.3 kB
+  ├ chunks/4bd1b696-100b9d70ed4e49c1.js  54.2 kB
+  └ other shared chunks (total)          2.05 kB
+
+
+ƒ Middleware                             39.8 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
